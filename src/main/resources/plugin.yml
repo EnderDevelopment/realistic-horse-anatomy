@@ -1,0 +1,8 @@
+name: HorseRealism
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  horsestats:
+    description: Show the stats and lineage of the horse you are riding or looking at.
+    usage: /horsestats
